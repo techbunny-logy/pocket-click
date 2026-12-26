@@ -56,9 +56,3 @@ A responsive 3D-printed fidget keychain storefront built with **Separation of Co
 * `window.addEventListener('scroll', ...)` — Calculates scroll position to drift the giant `CLICKS` watermark sideways.
 
 ---
-
-## 4. Quick Setup Checklist
-
-1. Replace `60123456789` in `index.html` with the owner's real WhatsApp number (keep `60` in front, no `+`).
-2. Verify every filename in `images/` and `fonts/` matches the exact spelling and capitalization in the code.
-3. Drag the `pocket-click/` folder to **Netlify Drop** to get a free live link.
